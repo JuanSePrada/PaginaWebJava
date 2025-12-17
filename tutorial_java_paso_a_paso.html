@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tutorial Java Paso a Paso</title>
+  <link rel="stylesheet" href="tutorial-java-style.css">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1, h2, h3 {
+      color: #2a5298;
+    }
+    .section {
+      background: #ffffff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    code {
+      font-family: Consolas, monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tutorial de Java Paso a Paso</h1>
+  <p>Este tutorial está diseñado para aprender Java desde lo básico, enfocándose en las estructuras más importantes: <strong>if / else if</strong>, <strong>switch</strong>, <strong>ciclos</strong> y <strong>métodos</strong>. Cada tema incluye una explicación y <strong>dos ejemplos</strong>.</p>
+
+  <!-- IF / ELSE IF -->
+  <div class="section">
+    <h2>1. Estructura if / else if</h2>
+    <p>Se utiliza para tomar decisiones según una condición.</p>
+
+    <h3>Ejemplo 1: Número positivo o negativo</h3>
+    <pre><code>int numero = -5;
+
+if (numero > 0) {
+    System.out.println("El número es positivo");
+} else if (numero < 0) {
+    System.out.println("El número es negativo");
+} else {
+    System.out.println("El número es cero");
+}
+</code></pre>
+
+    <h3>Ejemplo 2: Clasificación por edad</h3>
+    <pre><code>int edad = 20;
+
+if (edad < 12) {
+    System.out.println("Niño");
+} else if (edad < 18) {
+    System.out.println("Adolescente");
+} else {
+    System.out.println("Adulto");
+}
+</code></pre>
+  </div>
+
+  <!-- SWITCH -->
+  <div class="section">
+    <h2>2. Estructura switch</h2>
+    <p>Se usa cuando hay varias opciones basadas en un mismo valor.</p>
+
+    <h3>Ejemplo 1: Menú de opciones</h3>
+    <pre><code>int opcion = 2;
+
+switch (opcion) {
+    case 1:
+        System.out.println("Opción 1 seleccionada");
+        break;
+    case 2:
+        System.out.println("Opción 2 seleccionada");
+        break;
+    case 3:
+        System.out.println("Opción 3 seleccionada");
+        break;
+    default:
+        System.out.println("Opción no válida");
+}
+</code></pre>
+
+    <h3>Ejemplo 2: Días de la semana</h3>
+    <pre><code>int dia = 5;
+
+switch (dia) {
+    case 1: System.out.println("Lunes"); break;
+    case 2: System.out.println("Martes"); break;
+    case 3: System.out.println("Miércoles"); break;
+    case 4: System.out.println("Jueves"); break;
+    case 5: System.out.println("Viernes"); break;
+    default: System.out.println("Fin de semana");
+}
+</code></pre>
+  </div>
+
+  <!-- CICLOS -->
+  <div class="section">
+    <h2>3. Ciclos (for, while)</h2>
+    <p>Los ciclos permiten repetir una acción varias veces.</p>
+
+    <h3>Ejemplo 1: Ciclo for</h3>
+    <pre><code>for (int i = 1; i <= 5; i++) {
+    System.out.println("Número: " + i);
+}
+</code></pre>
+
+    <h3>Ejemplo 2: Ciclo while</h3>
+    <pre><code>int i = 1;
+
+while (i <= 5) {
+    System.out.println("Número: " + i);
+    i++;
+}
+</code></pre>
+  </div>
+
+  <!-- METODOS -->
+  <div class="section">
+    <h2>4. Métodos en Java</h2>
+    <p>Los métodos permiten organizar el código y reutilizarlo.</p>
+
+    <h3>Ejemplo 1: Método sin retorno</h3>
+    <pre><code>public static void saludar() {
+    System.out.println("Hola, bienvenido a Java");
+}
+
+public static void main(String[] args) {
+    saludar();
+}
+</code></pre>
+
+    <h3>Ejemplo 2: Método con retorno</h3>
+    <pre><code>public static int sumar(int a, int b) {
+    return a + b;
+}
+
+public static void main(String[] args) {
+    int resultado = sumar(3, 4);
+    System.out.println("Resultado: " + resultado);
+}
+</code></pre>
+  </div>
+
+  <p><strong>Fin del tutorial.</strong> Con estos conceptos ya puedes empezar a desarrollar programas básicos en Java.</p>
+
+</body>
+</html>
